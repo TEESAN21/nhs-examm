@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EliteBuy - About Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <style>
+    /* Custom Styles - Matching Other Pages */
+    .about-hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1550009158-9ebf69173e03?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      min-height: 40vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      padding: 80px 0;
+      margin-bottom: 40px;
+    }
+    .feature-icon {
+      font-size: 2.5rem;
+      color: #0d6efd;
+      margin-bottom: 1rem;
+    }
+    .simulation-notice {
+      background-color: #fff8e1;
+      border-left: 5px solid #ffc107;
+      padding: 20px;
+      margin: 30px 0;
+    }
+    .feature-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      height: 100%;
+      padding: 20px;
+      border-radius: 8px;
+      border: none;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .dev-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .accordion-button:not(.collapsed) {
+      background-color: rgba(13, 110, 253, 0.1);
+      color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="fas fa-laptop me-2"></i>EliteBuy
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">
+              <i class="fas fa-shopping-cart"></i> Cart
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="about-hero">
+    <div class="container">
+      <h1 class="display-4 fw-bold mb-3">About EliteBuy</h1>
+      <p class="lead">Your one step destination for quality products</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto">
+          <!-- Important Notice -->
+          <div class="simulation-notice">
+            <div class="d-flex align-items-center mb-2">
+              <i class="fas fa-exclamation-triangle text-warning me-2" style="font-size: 1.5rem;"></i>
+              <h3 class="text-warning mb-0">Important Notice</h3>
+            </div>
+            <p class="mb-0">
+              <strong>Welcome to EliteBuy!.</strong> At EliteBuy, we believe shopping should be simple, fun, and stress-free
+            </p>
+          </div>
+
+          <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+              <h2 class="mb-4">Our Purpose</h2>
+              <p>
+                Whether you’re looking for the latest fashion, everyday essentials, or unique gadgets, our goal is to bring you the best deals without compromising on quality.
+              </p>
+              <p>
+                All product images and descriptions are for demonstration purposes only. Prices and availability 
+                are fictional and don't represent actual market conditions.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                   alt="E-commerce concept" 
+                   class="img-fluid rounded shadow">
+            </div>
+          </div>
+
+          <h2 class="mb-4 text-center">Features of This Simulation</h2>
+          <div class="row g-4 mb-5">
+            <div class="col-md-4">
+              <div class="card feature-card h-100">
+                <div class="text-center">
+                  <div class="feature-icon">
+                    <i class="fas fa-search"></i>
+                  </div>
+                  <h4>Product Browsing</h4>
+                  <p>Explore our catalog of simulated tech products with detailed information.</p>
+                  <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                       alt="Product browsing" 
+                       class="dev-image">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card feature-card h-100">
+                <div class="text-center">
+                  <div class="feature-icon">
+                    <i class="fas fa-cart-plus"></i>
+                  </div>
+                  <h4>Cart Functionality</h4>
+                  <p>Add/remove items and adjust quantities in your simulated shopping cart.</p>
+                  <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                       alt="Shopping cart" 
+                       class="dev-image">
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card feature-card h-100">
+                <div class="text-center">
+                  <div class="feature-icon">
+                    <i class="fas fa-credit-card"></i>
+                  </div>
+                  <h4>Checkout Process</h4>
+                  <p>Experience a complete (but fake) checkout flow without real payments.</p>
+                  <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                       alt="Checkout process" 
+                       class="dev-image">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mb-5">
+            <div class="col-md-6 order-md-2">
+              <h2 class="mb-4">For Developers</h2>
+              <p>
+                This project showcases modern web development techniques including:
+              </p>
+              <ul class="mb-3">
+                <li>Responsive design with Bootstrap 5</li>
+                <li>Interactive components with React</li>
+                <li>Client-side state management</li>
+                <li>Simulated e-commerce workflows</li>
+              </ul>
+              <p>
+                The complete source code is available for educational purposes. Feel free to inspect and learn 
+                from the implementation.
+              </p>
+            </div>
+            <div class="col-md-6 order-md-1">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" 
+                   alt="Web development" 
+                   class="img-fluid rounded shadow">
+            </div>
+          </div>
+
+          <h2 class="mb-4 text-center">Frequently Asked Questions</h2>
+          <div class="accordion mb-5" id="faqAccordion">
+            <div class="accordion-item border mb-2 rounded">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  <i class="fas fa-question-circle text-primary me-2"></i> Can I actually buy products here?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  No, ShopEasy is a completely simulated experience. No real transactions occur, and no products 
+                  are actually for sale. This is purely for demonstration purposes.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border mb-2 rounded">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  <i class="fas fa-question-circle text-primary me-2"></i> What happens if I "complete" an order?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  You'll see a confirmation message, but no order is actually processed. No payment information 
+                  is stored or transmitted, and no products will be shipped.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item border rounded">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  <i class="fas fa-question-circle text-primary me-2"></i> Can I use this for my own projects?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  The code is provided for educational purposes. You're welcome to learn from it and adapt concepts 
+                  for your own projects, but please respect any licensing requirements for the components used.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>ShopEasy</h5>
+          <p>Your one-stop shop for all tech needs.</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white">Home</a></li>
+            <li><a href="products.html" class="text-white">Products</a></li>
+            <li><a href="about.html" class="text-white">About Us</a></li>
+            <li><a href="cart.html" class="text-white">Cart</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Contact</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-envelope me-2"></i> contact@shopeasy.com</li>
+            <li><i class="fas fa-phone me-2"></i> (123) 456-7890</li>
+          </ul>
+        </div>
+      </div>
+      <div class="row mt-3">
+        <div class="col-12">
+          <div class="alert alert-warning mb-0 text-center">
+            <i class="fas fa-info-circle me-2"></i>
+            <strong>Important:</strong> This is not a real store. No actual purchases can be made. This is a simulation for demonstration purposes only.
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="text-center">
+        <p class="mb-0">&copy; 2023 ShopEasy Simulation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EliteBuy - Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- React and Babel -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <style>
+    /* Custom Styles */
+    .hero-section {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1550009158-9ebf69173e03?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+      min-height: 60vh;
+    }
+    
+    .product-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      height: 100%;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .product-img {
+      height: 200px;
+      object-fit: contain;
+      padding: 20px;
+    }
+    .rating {
+      color: #ffc107;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- React Code -->
+  <script type="text/babel">
+    // Sample product data
+    const products = [
+      {
+        id: 1,
+        name: "Gaming Laptop Pro",
+        price: 1299.99,
+        image: "https://m.media-amazon.com/images/I/71S8sK0yBmL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Laptops"
+      },
+      {
+        id: 2,
+        name: "Ultra HD Monitor",
+        price: 349.99,
+        image: "https://m.media-amazon.com/images/I/81QpkIctqPL._AC_SX679_.jpg",
+        rating: 5,
+        category: "Monitors"
+      },
+      {
+        id: 3,
+        name: "Mechanical Keyboard",
+        price: 89.99,
+        image: "https://m.media-amazon.com/images/I/71tZW1aa+PL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Accessories"
+      },
+      {
+        id: 4,
+        name: "Wireless Mouse",
+        price: 29.99,
+        image: "https://m.media-amazon.com/images/I/61k5gjS5QlL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Accessories"
+      },
+      {
+        id: 5,
+        name: "Noise Cancelling Headphones",
+        price: 199.99,
+        image: "https://m.media-amazon.com/images/I/61CGHv6kmWL._AC_SX679_.jpg",
+        rating: 5,
+        category: "Audio"
+      },
+      {
+        id: 6,
+        name: "External SSD 1TB",
+        price: 129.99,
+        image: "https://m.media-amazon.com/images/I/71W4VfbhZQL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Storage"
+      },
+      {
+        id: 7,
+        name: "Gaming Desktop PC",
+        price: 1499.99,
+        image: "https://m.media-amazon.com/images/I/71Y1S1m-QAL._AC_SX679_.jpg",
+        rating: 5,
+        category: "Desktops"
+      },
+      {
+        id: 8,
+        name: "Webcam 4K",
+        price: 79.99,
+        image: "https://m.media-amazon.com/images/I/71iNwni9TsL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Accessories"
+      },
+      {
+        id: 9,
+        name: "Bluetooth Speaker",
+        price: 59.99,
+        image: "https://m.media-amazon.com/images/I/71yD9FDxJQL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Audio"
+      },
+      {
+        id: 10,
+        name: "Laptop Stand",
+        price: 24.99,
+        image: "https://m.media-amazon.com/images/I/61n4k-0F3BL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Accessories"
+      },
+      {
+        id: 11,
+        name: "USB-C Hub",
+        price: 39.99,
+        image: "https://m.media-amazon.com/images/I/61HfMp7uQBL._AC_SX679_.jpg",
+        rating: 4,
+        category: "Accessories"
+      },
+      {
+        id: 12,
+        name: "Ergonomic Chair",
+        price: 249.99,
+        image: "https://m.media-amazon.com/images/I/61y5GaLq9LL._AC_SX679_.jpg",
+        rating: 5,
+        category: "Furniture"
+      }
+    ];
+
+    function Header() {
+      return (
+        <nav className="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+          <div className="container">
+            <a className="navbar-brand fw-bold" href="index.html">
+              <i className="fas fa-laptop me-2"></i>EliteBuy
+            </a>
+            <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+              <span className="navbar-toggler-icon"></span>
+            </button>
+            <div className="collapse navbar-collapse" id="navbarNav">
+              <ul className="navbar-nav ms-auto">
+                <li className="nav-item">
+                  <a className="nav-link active" href="index.html">Home</a>
+                </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="about.html">About us</a>
+                </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="products.html">Products</a>
+                </li>
+                <li className="nav-item">
+                  <a className="nav-link" href="cart.html">
+                    <i className="fas fa-shopping-cart"></i> Cart
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      );
+    }
+
+    function ProductCard({ product }) {
+      return (
+        <div className="col-lg-2 col-md-4 col-6 mb-4"> {/* Changed col-sm-6 to col-6 */}
+          <div className="card product-card h-100">
+            <img src={product.image} className="card-img-top product-img" alt={product.name} />
+            <div className="card-body">
+              <h5 className="card-title">{product.name}</h5>
+              <div className="mb-2">
+                {[...Array(5)].map((_, i) => (
+                  <i 
+                    key={i} 
+                    className={`fas fa-star${i < product.rating ? '' : '-half-alt'}`}
+                  ></i>
+                ))}
+              </div>
+              <p className="card-text text-success fw-bold">${product.price.toFixed(2)}</p>
+            </div>
+            <div className="card-footer bg-white border-0">
+              <button className="btn btn-primary w-100">
+                <i className="fas fa-cart-plus me-2"></i>Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
+    function HomePage() {
+      return (
+        <>
+          <Header />
+          
+          {/* Hero Section */}
+          <section className="hero-section d-flex align-items-center text-white">
+            <div className="container text-center">
+              <h1 className="display-4 fw-bold mb-3">Welcome to EliteBuy</h1>
+              <p className="lead mb-4">Discover the best tech products at unbeatable prices</p>
+              <a href="products.html" className="btn btn-light btn-lg px-4 py-2">
+                Shop Now <i className="fas fa-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </section>
+          
+          {/* Featured Products */}
+          <section className="py-5 bg-light">
+            <div className="container">
+              <div className="d-flex justify-content-between align-items-center mb-4">
+                <h2 className="fw-bold">Featured Products</h2>
+                <a href="products.html" className="btn btn-outline-primary">
+                  View All <i className="fas fa-chevron-right ms-1"></i>
+                </a>
+              </div>
+              
+              <div className="row">
+                {products.map(product => (
+                  <ProductCard key={product.id} product={product} />
+                ))}
+              </div>
+            </div>
+          </section>
+          
+          {/* Call to Action */}
+          <section className="py-5 bg-dark text-white">
+            <div className="container text-center">
+              <h2 className="mb-4">Ready to upgrade your tech?</h2>
+              <a href="products.html" className="btn btn-light btn-lg px-4 py-2">
+                Browse All Products <i className="fas fa-arrow-right ms-2"></i>
+              </a>
+            </div>
+          </section>
+
+          {/* Footer */}
+          <footer className="bg-dark text-white py-4">
+            <div className="container">
+              <div className="row">
+                <div className="col-md-4">
+                  <h5>ShopEasy</h5>
+                  <p>Your one-stop shop for all tech needs.</p>
+                </div>
+                <div className="col-md-4">
+                  <h5>Quick Links</h5>
+                  <ul className="list-unstyled">
+                    <li><a href="index.html" className="text-white">Home</a></li>
+                    <li><a href="products.html" className="text-white">Products</a></li>
+                    <li><a href="about.html" className="text-white">About Us</a></li>
+                  </ul>
+                </div>
+                <div className="col-md-4">
+                  <h5>Contact</h5>
+                  <ul className="list-unstyled">
+                    <li><i className="fas fa-envelope me-2"></i> contact@shopeasy.com</li>
+                    <li><i className="fas fa-phone me-2"></i> (123) 456-7890</li>
+                  </ul>
+                </div>
+                <div class="col-md-4">
+                  <h5>Important Note</h5>
+                  <p class="small">This is not a real store. No actual purchases can be made. This is a simulation for demonstration purposes only.</p>
+                </div>
+              </div>
+              <hr />
+              <div className="text-center">
+                <p className="mb-0">&copy; 2023 ShopEasy. All rights reserved.</p>
+              </div>
+            </div>
+          </footer>
+        </>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<HomePage />);
+  </script>
+</body>
+</html>
